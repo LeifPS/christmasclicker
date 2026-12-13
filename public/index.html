@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<script src="lgh-vorlade.js"></script><!--lgh-->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<title>Christmas Clicker</title>
+<meta name="theme-color" content="#070d24">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="szene"></canvas>
+<main id="app" data-ansicht="klick">
+ <section id="links">
+  <div id="zaehler"><b id="zahl">0</b><span>Geschenke</span><small id="rate">0 pro Sekunde</small></div>
+  <div id="buffs"></div>
+  <div id="buehne">
+   <div id="strahlen"></div>
+   <button id="geschenk" aria-label="Geschenk antippen"></button>
+   <div id="kobolde"></div>
+  </div>
+  <div id="ticker"></div>
+ </section>
+ <section id="mitte" class="glas">
+  <nav id="reiter"></nav>
+  <div id="seite"></div>
+ </section>
+ <section id="laden" class="glas">
+  <div id="mengen"></div>
+  <div id="upgrades"></div>
+  <div id="gebaeude"></div>
+ </section>
+ <nav id="unten"><button data-a="klick">Geschenk</button><button data-a="laden">Laden</button><button data-a="mitte">Mehr</button></nav>
+</main>
+<div id="schwebend"></div>
+<div id="meldungen"></div>
+<div id="info" hidden></div>
+<div id="fenster" hidden><div class="glas" id="fensterinhalt"></div></div>
+<script src="inhalt.js"></script>
+<script src="spiel.js"></script>
+<script src="szene.js"></script>
+<script src="ui.js"></script>
+<!--lgh-start--><script>window.LGH_SPIEL='christmasclicker';window.LGH_POS='bc';window.LGH_EIGENER_KNOPF=true;</script><script src="lgh-modul.js"></script><!--lgh-ende-->
+</body>
+</html>
